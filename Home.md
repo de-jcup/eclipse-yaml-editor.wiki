@@ -1,0 +1,23 @@
+# About
+This plugin is just a simple YAML editor. 
+The editor will be available at https://marketplace.eclipse.org/content/yaml-editor _(after moderation phase is done)_
+
+# Features:
+- Fast and small
+- Vertical Ruler which can be moved (F3)
+- Simple code completion for existing words
+- Ignoring always tabs ...
+- Syntaxhighlighting, colors can be customized, defaults for dark themes exist
+- Comment toggling (CTRL + 7)
+
+More features upcoming, currently only alpha state.
+
+# Why another yaml editor for eclipse?
+There exists some other editors for eclipse for yaml but there were some issues which annoyed me
+- One of them had an odd syntax highlighting beahviour (delayed)
+- No vertical ruler (an important feature for myself)
+- Tabs not allways surpresssed
+- No code completion 
+
+Also I did wrote a Yaml-Editor many years ago (see https://sourceforge.net/projects/yamli/) and wanted to bring at least
+some of the features back to live. Did not transfer code or something because at these times I was defining it with `LGPL` license and I am not sure if a license change to Apache 2.0 would be possible (even as an owner).
