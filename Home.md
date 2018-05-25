@@ -1,4 +1,6 @@
 # About
+![Yaml Editor Banner Image](https://github.com/de-jcup/eclipse-yaml-editor/blob/master/yamleditor-plugin/icons/yaml-editor-logo.png)
+
 This plugin is just a simple YAML editor. 
 The editor will be available at https://marketplace.eclipse.org/content/yaml-editor _(after moderation phase is done)_
 
