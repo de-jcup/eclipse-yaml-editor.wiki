@@ -6,7 +6,8 @@ The editor is available at https://marketplace.eclipse.org/content/yaml-editor
 
 # Features:
 - Fast and small
-- Validation
+- Validation  
+  (is done internally by embedded [snake yaml parser](bitbucket.org/asomov/snakeyaml) )
 - Outline + Quickoutline
 - Vertical Ruler which can be moved (F3)
 - Simple code completion for existing words
