@@ -2,7 +2,7 @@
 ![Yaml Editor Banner Image](https://github.com/de-jcup/eclipse-yaml-editor/blob/master/yamleditor-plugin/icons/yaml-editor-logo.png)
 
 This plugin is just a simple eclipse editor for [YAML](http://yaml.org/spec/1.2/spec.html) files. 
-The editor will be available at https://marketplace.eclipse.org/content/yaml-editor _(after moderation phase is done)_
+The editor is available at https://marketplace.eclipse.org/content/yaml-editor
 
 # Features:
 - Fast and small
