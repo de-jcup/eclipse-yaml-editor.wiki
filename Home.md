@@ -6,13 +6,16 @@ The editor will be available at https://marketplace.eclipse.org/content/yaml-edi
 
 # Features:
 - Fast and small
+- Validation
+- Outline + Quickoutline
 - Vertical Ruler which can be moved (F3)
 - Simple code completion for existing words
-- Ignoring always tabs ...
+- Entering a tab key will always result in no tab but 3 spaces...
 - Syntaxhighlighting, colors can be customized, defaults for dark themes exist
 - Comment toggling (CTRL + 7)
 
-More features upcoming, currently only alpha state.
+
+More features upcoming, currently BETA state.
 
 # Why another yaml editor for eclipse?
 There exists some other editors for eclipse for yaml but there were some issues which annoyed me
