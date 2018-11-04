@@ -7,15 +7,15 @@ The editor is available at https://marketplace.eclipse.org/content/yaml-editor
 # Features:
 - Fast and small
 - Validation  
-  (is done internally by embedded [snake yaml parser](https://bitbucket.org/asomov/snakeyaml) )
+  _(is done internally by embedded [snake yaml parser](https://bitbucket.org/asomov/snakeyaml) )_
 - Outline + Quickoutline
 - Vertical Ruler which can be moved (F3)
 - Simple code completion for existing words
 - Entering a tab key will always result in no tab but 3 spaces...
 - Syntax highlighting, colors can be customized, defaults for dark themes exist
 - Comment toggling (CTRL + 7)
-- Folding
-  (can be turned off/on in preferences)
+- Folding  
+  _(can be turned off/on in preferences)_
 - Task support (`TODO`, `FIXME` or even custom tags...)
 
 
