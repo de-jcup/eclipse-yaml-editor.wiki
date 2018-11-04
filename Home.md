@@ -15,6 +15,7 @@ The editor is available at https://marketplace.eclipse.org/content/yaml-editor
 - Syntax highlighting, colors can be customized, defaults for dark themes exist
 - Comment toggling (CTRL + 7)
 - Folding
+  (can be turned off/on in preferences)
 - Task support (`TODO`, `FIXME` or even custom tags...)
 
 
