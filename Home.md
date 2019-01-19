@@ -11,7 +11,7 @@ The editor is available at https://marketplace.eclipse.org/content/yaml-editor
 - Outline + Quickoutline
 - Vertical Ruler which can be moved (F3)
 - Simple code completion for existing words
-- Entering a tab key will always result in no tab but 3 spaces...
+- Entering a tab key will always result in no tab but (per default) 3 spaces (configurable)
 - Syntax highlighting, colors can be customized, defaults for dark themes exist
 - Comment toggling (CTRL + 7)
 - Folding  
