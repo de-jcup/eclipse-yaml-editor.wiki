@@ -14,6 +14,7 @@ The editor is available at https://marketplace.eclipse.org/content/yaml-editor
 - Entering a tab key will always result in no tab but (per default) 3 spaces (configurable)
 - Syntax highlighting, colors can be customized, defaults for dark themes exist
 - Comment toggling (CTRL + 7)
+- Auto closing brackets
 - Folding  
   _(can be turned off/on in preferences)_
 - Task support (`TODO`, `FIXME` or even custom tags...)
