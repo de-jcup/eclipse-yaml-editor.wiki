@@ -16,9 +16,9 @@ The editor is available at https://marketplace.eclipse.org/content/yaml-editor
 - Comment toggling (CTRL + 7)
 - Auto closing brackets
 - Folding  
-  _(can be turned off/on in preferences)_
+  _(can be turned on/off in preferences for new opened editors, or inside editor by context menu on ruler column)_
 - Task support (`TODO`, `FIXME` or even custom tags...)
-
+- Templates (contains already `TODO`, `FIXME` default templates)
 
 # Why another yaml editor for eclipse?
 There exists some other editors for eclipse for yaml but there were some issues which annoyed me
