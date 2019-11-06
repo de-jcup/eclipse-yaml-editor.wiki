@@ -10,8 +10,6 @@ The editor is available at https://marketplace.eclipse.org/content/yaml-editor
   _(is done internally by embedded [snake yaml parser](https://bitbucket.org/asomov/snakeyaml) )_
 - Outline + Quickoutline
 - Support for Go Tempates (see [#76](https://github.com/de-jcup/eclipse-yaml-editor/issues/76#issuecomment-550085378) )  
-  _When the editor finds a {{ it will recognize it as a Go template and tries to sanitize the go template parts into valid yaml so its still parseable and shows up errors._
-_Also additional syntax highlighting will be provided._
 - Sorting (ascending) of mappings (see [#56](https://github.com/de-jcup/eclipse-yaml-editor/issues/56#issuecomment-549190208) )
 - Vertical Ruler which can be moved (F3)
 - Simple code completion for existing words
