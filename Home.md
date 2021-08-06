@@ -29,3 +29,5 @@ There exists some other editors for eclipse for yaml but there were some issues 
 - Tabs not allways surpresssed
 - No code completion 
 
+# I am new to yaml and want to learn more about the format
+Please take a look at https://www.codeproject.com/Articles/1214409/Learn-YAML-in-five-minutes . It really gives you a five minute overview over yaml and howto avoid the typical pitfalls.
